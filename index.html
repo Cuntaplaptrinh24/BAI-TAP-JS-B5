@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-100 p-6">
+    <div class="mx-auto max-w-4xl bg-white rounded-lg p-6">
+        <h1 class="text-center text-green-500 text-2xl mb-4">Bài tập JavaScript - Hàm</h1>
+
+        <!-- Bài 1: Quản lý tuyển sinh -->
+        <div class="bg-blue-200 rounded-lg p-4">
+            <h2 class="font-bold text-indigo-500 mb-2">Bài 1: Quản lý tuyển sinh</h2>
+
+            <div>
+                <label class="block text-sm font-medium mb-1">Điểm chuẩn: </label>
+                <input
+                    type="text"
+                    id="input-diem-chuan"
+                    placeholder="Nhập điểm chuẩn"
+                    class="w-full border border-gray-600 rounded p-3"
+                >
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium mb-1 mt-2">Điểm môn 1: </label>
+                <input
+                    type="text"
+                    id="input-mon-1"
+                    placeholder="Nhập điểm môn 1"
+                    class="w-full border border-gray-600 rounded p-3"
+                >
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium mb-1 mt-2">Điểm môn 2: </label>
+                <input
+                    type="text"
+                    id="input-mon-2"
+                    placeholder="Nhập điểm môn 2"
+                    class="w-full border border-gray-600 rounded p-3"
+                >
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium mb-1 mt-2">Điểm môn 3: </label>
+                <input
+                    type="text"
+                    id="input-mon-3"
+                    placeholder="Nhập điểm môn 3"
+                    class="w-full border border-gray-600 rounded p-3"
+                >
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium mb-1 mt-2">Khu vực: </label>
+                <select id="input-khu-vuc" class="w-full border border-gray-600 rounded p-3">
+                    <option value="X">Chọn khu vực</option>
+                    <option value="A">Khu vực A</option>
+                    <option value="B">Khu vực B</option>
+                    <option value="C">Khu vực C</option>
+                    <option value="X">Không thuộc khu vực ưu tiên</option>
+                </select>
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium mb-1 mt-2">Đối tượng: </label>
+                <select id="input-doi-tuong" class="w-full border border-gray-600 rounded p-3">
+                    <option value="0">Chọn đối tượng</option>
+                    <option value="1">Đối tượng 1</option>
+                    <option value="2">Đối tượng 2</option>
+                    <option value="3">Đối tượng 3</option>
+                    <option value="0">Không thuộc đối tượng ưu tiên</option>
+                </select>
+            </div>
+
+            <button id="btn-tuyen-sinh" class="bg-blue-500 text-white p-2 rounded-lg mt-2">
+                Tính kết quả
+            </button>
+
+            <p id="result-tuyen-sinh" class="bg-red-200 text-white p-3 rounded-lg mt-1"></p>
+        </div>
+
+        <!-- Bài 2: Tính tiền điện -->
+        <div class="bg-blue-200 rounded-lg mt-6 p-4">
+            <h2 class="font-bold text-indigo-500 mb-2">Bài 2: Tính tiền điện</h2>
+
+            <div>
+                <label class="block text-sm font-medium mb-1">Họ tên: </label>
+                <input
+                    type="text"
+                    id="input-ho-ten-dien"
+                    placeholder="Nhập họ tên"
+                    class="w-full border border-gray-600 rounded p-3"
+                >
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium mb-1 mt-2">Số kw tiêu thụ: </label>
+                <input
+                    type="text"
+                    id="input-so-kw"
+                    placeholder="Nhập số kw"
+                    class="w-full border border-gray-600 rounded p-3"
+                >
+            </div>
+
+            <button id="btn-tinh-dien" class="bg-blue-500 text-white p-2 rounded-lg mt-2">
+                Tính tiền điện
+            </button>
+
+            <p id="result-tien-dien" class="bg-red-200 text-white p-3 rounded-lg mt-1"></p>
+        </div>
+
+        <!-- Bài 3: Tính thuế thu nhập cá nhân -->
+        <div class="bg-blue-200 rounded-lg mt-6 p-4">
+            <h2 class="font-bold text-indigo-500 mb-2">Bài 3: Tính thuế thu nhập cá nhân</h2>
+
+            <div>
+                <label class="block text-sm font-medium mb-1">Họ tên: </label>
+                <input
+                    type="text"
+                    id="input-ho-ten-thue"
+                    placeholder="Nhập họ tên"
+                    class="w-full border border-gray-600 rounded p-3"
+                >
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium mb-1 mt-2">Tổng thu nhập năm: </label>
+                <input
+                    type="text"
+                    id="input-thu-nhap-nam"
+                    placeholder="Nhập tổng thu nhập năm"
+                    class="w-full border border-gray-600 rounded p-3"
+                >
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium mb-1 mt-2">Số người phụ thuộc: </label>
+                <input
+                    type="text"
+                    id="input-nguoi-phu-thuoc"
+                    placeholder="Nhập số người phụ thuộc"
+                    class="w-full border border-gray-600 rounded p-3"
+                >
+            </div>
+
+            <button id="btn-tinh-thue" class="bg-blue-500 text-white p-2 rounded-lg mt-2">
+                Tính thuế
+            </button>
+
+            <p id="result-thue" class="bg-red-200 text-white p-3 rounded-lg mt-1"></p>
+        </div>
+
+        <!-- Bài 4: Tính tiền cáp -->
+        <div class="bg-blue-200 rounded-lg mt-6 p-4">
+            <h2 class="font-bold text-indigo-500 mb-2">Bài 4: Tính tiền cáp</h2>
+
+            <div>
+                <label class="block text-sm font-medium mb-1">Mã khách hàng: </label>
+                <input
+                    type="text"
+                    id="input-ma-khach-hang"
+                    placeholder="Nhập mã khách hàng"
+                    class="w-full border border-gray-600 rounded p-3"
+                >
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium mb-1 mt-2">Loại khách hàng: </label>
+                <select id="input-loai-khach-hang" class="w-full border border-gray-600 rounded p-3">
+                    <option value="0">Chọn loại khách hàng</option>
+                    <option value="nhaDan">Nhà dân</option>
+                    <option value="doanhNghiep">Doanh nghiệp</option>
+                </select>
+            </div>
+
+            <div id="div-so-ket-noi" style="display: none;">
+                <label class="block text-sm font-medium mb-1 mt-2">Số kết nối: </label>
+                <input
+                    type="text"
+                    id="input-so-ket-noi"
+                    placeholder="Nhập số kết nối"
+                    class="w-full border border-gray-600 rounded p-3"
+                >
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium mb-1 mt-2">Số kênh cao cấp: </label>
+                <input
+                    type="text"
+                    id="input-so-kenh"
+                    placeholder="Nhập số kênh cao cấp"
+                    class="w-full border border-gray-600 rounded p-3"
+                >
+            </div>
+
+            <button id="btn-tinh-cap" class="bg-blue-500 text-white p-2 rounded-lg mt-2">
+                Tính tiền cáp
+            </button>
+
+            <p id="result-cap" class="bg-red-200 text-white p-3 rounded-lg mt-1"></p>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/bai2.js"></script>
+    <script src="js/bai3.js"></script>
+    <script src="js/bai4.js"></script>
+    <script src="js/ifElse.js"></script>
+    <script src="js/arrayLoop.js"></script>
+</body>
+</html>
